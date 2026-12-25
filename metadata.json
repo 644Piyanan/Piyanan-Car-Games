@@ -1,0 +1,6 @@
+{
+  "name": "The Gemini Word Challenge",
+  "description": "An interactive English fill-in-the-blank vocabulary game with bilingual English and Thai definitions, smart letter hints, scoring, and post-answer illustrated vocabulary plates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
